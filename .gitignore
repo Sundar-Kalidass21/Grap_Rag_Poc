@@ -1,0 +1,40 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# ===== Virtual Environment =====
+venv/
+.env/
+.env.*
+
+# ===== IDEs / Editors =====
+.vscode/
+.idea/
+*.swp
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== LangChain / RAG artifacts =====
+chroma/
+vectorstore/
+faiss_index/
+*.sqlite
+*.db
+
+# ===== Secrets =====
+.env
+.env.local
+.env.dev
+.env.prod
